@@ -1,0 +1,359 @@
+/* Variables de diseño del sistema - Minimalismo Premium (Estilo Editorial/Notion) */
+:root {
+    --bg-primary: #f1f5f9; /* Slate 100 - Fondo con más contraste */
+    --bg-secondary: #ffffff;
+    --text-main: #18181b;
+    --text-muted: #64748b;
+    --border-color: #cbd5e1; /* Slate 300 - Bordes mucho más visibles */
+    --accent-color: #4f46e5; /* Indigo 600 - Toque de color elegante y vivo */
+    --accent-hover: #3730a3; /* Indigo 800 */
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-heading: 'Outfit', sans-serif;
+}
+
+/* Reset de estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+}
+
+/* Ocultar decoraciones de fondo de la versión anterior */
+.background-decor {
+    display: none;
+}
+
+/* Contenedor principal de la aplicación - Caja limpia minimalista */
+.app-container {
+    width: 100%;
+    max-width: 680px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 3.5rem 3rem;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06); /* Sombra elegante más pronunciada */
+}
+
+@media (max-width: 640px) {
+    .app-container {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* Encabezado */
+.app-header {
+    text-align: left;
+    margin-bottom: 3rem;
+}
+
+.badge {
+    background-color: #e0e7ff; /* Fondo Indigo claro */
+    color: var(--accent-color); /* Texto Indigo oscuro */
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+    border: 1px solid #c7d2fe;
+    display: inline-block;
+    margin-bottom: 0.75rem;
+}
+
+.app-header h1 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 2.2rem;
+    color: var(--text-main);
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+}
+
+.divider {
+    height: 2px;
+    width: 40px;
+    background-color: var(--accent-color);
+    margin-top: 0.75rem;
+}
+
+/* Sección de descripción */
+.description-section {
+    border-left: 3px solid var(--accent-color); /* Borde Indigo visible */
+    padding-left: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.description-section h2 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.75rem;
+    color: var(--accent-color);
+}
+
+.description-section p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.description-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tarjeta del Simulador / Acción */
+.simulator-card {
+    text-align: left;
+    background-color: #f8fafc; /* Color Slate 50 - sutilmente vivo */
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.simulator-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.simulator-card p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Botón principal minimalista */
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: none;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 0.8rem 1.6rem;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+.btn-primary .icon {
+    font-size: 1rem;
+}
+
+/* Sección de Resultados */
+.result-section {
+    margin-bottom: 3rem;
+    animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.result-card {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.result-header h3 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.status-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.status-badge.success {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.status-badge.warning {
+    background-color: #fffbeb;
+    color: #92400e;
+    border: 1px solid #fef3c7;
+}
+
+.status-badge.danger {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fee2e2;
+}
+
+/* Grid de detalles */
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 480px) {
+    .result-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.result-item {
+    background: #fafafa;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.result-item .label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.result-item .value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.result-item .value.highlighted {
+    color: var(--accent-color);
+    font-size: 1.25rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+/* Caja de Actividades */
+.activities-box {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.activities-box h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+}
+
+.activities-box ul {
+    list-style: none;
+}
+
+.activities-box li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.activities-box li:last-child {
+    border-bottom: none;
+}
+
+.activities-box li .act-cost {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* Caja de Consejo */
+.advice-box {
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    border: 1px solid transparent;
+}
+
+.advice-box.success {
+    background-color: #f0fdf4;
+    border-left: 3px solid #166534;
+    color: #14532d;
+    border-color: #dcfce7;
+}
+
+.advice-box.warning {
+    background-color: #fffbeb;
+    border-left: 3px solid #92400e;
+    color: #78350f;
+    border-color: #fef3c7;
+}
+
+.advice-box.danger {
+    background-color: #fef2f2;
+    border-left: 3px solid #991b1b;
+    color: #7f1d1d;
+    border-color: #fee2e2;
+}
+
+/* Footer */
+.app-footer {
+    text-align: left;
+    margin-top: 3.5rem;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border-color);
+    padding-top: 1.5rem;
+}
+
+.app-footer small {
+    display: block;
+    margin-top: 0.25rem;
+    color: #94a3b8;
+}
+

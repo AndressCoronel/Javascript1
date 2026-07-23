@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Presupuesto de Viaje - Entregable 1</title>
+    <!-- Google Fonts para una tipografía moderna y premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Vinculación del archivo CSS ubicado en la subcarpeta css -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <span class="badge">JavaScript - Coderhouse</span>
+            <h1>Simulador de Presupuesto de Viaje</h1>
+            <div class="divider"></div>
+        </header>
+
+        <section class="description-section">
+            <h2>Sobre este Simulador</h2>
+            <p>
+                Este proyecto es un simulador interactivo de presupuesto y planificación de viajes desarrollado para la primera entrega del curso de JavaScript. Su propósito es guiar al usuario a través de una serie de preguntas dinámicas para calcular el costo estimado de sus próximas vacaciones. A través de cuadros de diálogo, el usuario definirá su destino ideal, la cantidad de días de estadía y su presupuesto máximo disponible.
+            </p>
+            <p>
+                A partir de estas entradas, el algoritmo procesará los datos calculando un costo base por día según el destino seleccionado. Además, mediante un bucle iterativo, el simulador permitirá añadir múltiples actividades personalizadas (como excursiones, cenas especiales o pases de museo) almacenándolas en un listado dinámico. El resultado final se mostrará detalladamente mediante alertas interactivas, en la consola de JavaScript en formato de tabla, y se plasmará visualmente en la interfaz del navegador.
+            </p>
+        </section>
+
+        <section class="simulator-card">
+            <div class="card-content">
+                <h3>¿Listo para planificar tu viaje?</h3>
+                <p>Presiona el botón a continuación para iniciar el simulador interactivo. Te solicitaremos datos mediante ventanas emergentes y verás todo el proceso reflejado en la consola.</p>
+                
+                <button id="btn-iniciar" class="btn-primary">
+                    <span class="icon">✈️</span> Iniciar Simulador
+                </button>
+            </div>
+        </section>
+
+        <section id="result-section" class="result-section hidden">
+            <div class="result-card">
+                <div class="result-header">
+                    <span class="status-badge" id="budget-status">Verificando...</span>
+                    <h3>Resumen del Viaje a <span id="res-destino">-</span></h3>
+                </div>
+                <div class="result-body">
+                    <div class="result-grid">
+                        <div class="result-item">
+                            <span class="label">Duración</span>
+                            <span class="value" id="res-dias">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Costo Hospedaje/Comida</span>
+                            <span class="value" id="res-costo-base">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Presupuesto Límite</span>
+                            <span class="value" id="res-presupuesto-max">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Total Estimado</span>
+                            <span class="value highlighted" id="res-total">-</span>
+                        </div>
+                    </div>
+
+                    <div class="activities-box">
+                        <h4>Actividades planificadas:</h4>
+                        <ul id="res-lista-actividades">
+                            <!-- Se cargará con JS -->
+                        </ul>
+                    </div>
+
+                    <div class="advice-box" id="res-consejo-box">
+                        <p id="res-consejo-texto"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="app-footer">
+            <p>Entregable 1 | Desarrollado por Andres</p>
+            <small>Abre las herramientas de desarrollador (F12) para ver el procesamiento en la Consola JS.</small>
+        </footer>
+    </main>
+
+    <!-- Vinculación del archivo JS ubicado en la subcarpeta js -->
+    <script src="js/script.js"></script>
+</body>
+</html>
